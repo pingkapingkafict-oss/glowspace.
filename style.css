@@ -1,0 +1,70 @@
+:root{--maroon:#6B263D;--rose:#A64D68;--blush:#EBCBD2;--beige:#F4EBDD;--cream:#FFFDFC}
+*{box-sizing:border-box;margin:0}
+body{font:400 15px/1.6 Poppins,sans-serif;background:var(--cream);color:#3a2a2f}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif;color:var(--maroon)}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 5%;background:var(--cream);border-bottom:1px solid var(--blush)}
+.logo{font-size:26px;font-weight:700}.logo span{color:var(--rose)}
+.nav nav{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.nav nav a.on{color:var(--rose);border-bottom:2px solid var(--rose)}
+main{max-width:1100px;margin:auto;padding:28px 5% 50px;min-height:70vh}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--beige);border-radius:20px;padding:36px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:8px 0 12px}
+.hero img{border-radius:16px;width:100%}
+.tag{font-size:12px;letter-spacing:.12em;color:var(--rose);font-weight:600;text-transform:uppercase}
+.btn{display:inline-block;background:var(--maroon);color:#fff;border:0;border-radius:30px;padding:10px 24px;font:500 14px Poppins,sans-serif;cursor:pointer;margin-top:10px}
+.btn:hover{background:var(--rose)}.btn.alt{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
+h2{font-size:26px;margin:34px 0 14px}
+.cats{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:var(--blush);color:var(--maroon);padding:7px 18px;border-radius:20px;font-size:13px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--blush);border-radius:14px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(107,38,61,.12)}
+.card img{width:100%;height:210px;object-fit:cover;background:var(--beige)}
+.card div{padding:12px 14px}.card h3{font-size:16px;margin:2px 0 6px}
+small{color:#7a6a6f}.st{color:#d4a017;letter-spacing:2px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+input,select,textarea{font:inherit;padding:9px 12px;border:1px solid var(--blush);border-radius:10px;background:#fff;color:inherit}
+.bar input{flex:1;min-width:180px}
+.detail{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.detail>img{width:100%;border-radius:16px;background:var(--beige);max-height:480px;object-fit:contain}
+.box{background:#fff;border:1px solid var(--blush);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.box img{max-width:160px;border-radius:8px;margin-top:8px;display:block}
+form.box{display:grid;gap:12px;max-width:620px}
+label{font-weight:500;font-size:13px;display:grid;gap:4px}
+.msg{background:var(--blush);color:var(--maroon);padding:10px 16px;border-radius:10px;margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+footer{background:var(--beige);text-align:center;padding:24px 5%;color:var(--maroon)}
+@media(max-width:700px){.hero,.detail,.two{grid-template-columns:1fr}.hero{padding:22px}}
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%) translateY(20px);
+  background: #7a2438;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: .95rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,.2);
+  opacity: 0;
+  transition: .3s;
+  z-index: 999;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.modal-bg{position:fixed;inset:0;background:rgba(60,20,35,.45);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:20px;z-index:100;opacity:0;transition:opacity .2s}
+.modal-bg.show{opacity:1}
+.modal{width:100%;max-width:360px;background:#fffdfb;border-radius:20px;padding:28px 24px;
+  text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.2);
+  transform:translateY(12px) scale(.96);transition:transform .2s}
+.modal-bg.show .modal{transform:none}
+.modal-icon{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:#f7e6ea;
+  display:grid;place-items:center;font-size:26px}
+.modal h3{margin:0 0 6px}
+.modal p{margin:0 0 20px;color:#777;font-size:.95rem}
+.modal-actions{display:flex;gap:10px;justify-content:center}
+.modal-actions .btn{flex:1;margin:0}
